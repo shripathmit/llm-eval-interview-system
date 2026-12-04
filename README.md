@@ -13,6 +13,7 @@
 
 | Link | Use it for |
 |---|---|
+| 📖 [How to Build a Trustworthy Evaluation Framework](articles/how-to-build-a-trustworthy-evaluation-framework.md) | The essay version of this repo: ground truth, sample sizes, judge bias checks, and the regression gate, in plain language |
 | 🧾 [Cheatsheet](cheatsheets/metrics_cheatsheet.md) | Every core eval metric compared in one table - best for a phone screen the same day |
 | 🗺️ [Learning Path](00_overview/learning_path.md) | Structured curriculum if you have more than a few days to prepare |
 | 🧭 [Eval Taxonomy](00_overview/eval_taxonomy.md) | All 18 eval types mapped by ground truth, judge, timing, and what they measure |
